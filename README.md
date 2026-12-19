@@ -18,7 +18,7 @@ Coffee | 25.0
 Chai   | 15.0
 minidb> EXPLAIN SELECT * FROM items WHERE id = 2;
 plan
---------------------------------------------
+------------------------------------------
 SEARCH items USING INDEX pk_items (id = ?)
 ```
 
